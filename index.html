@@ -1,14 +1,40 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    
+    <link rel="icon" type="image/png" href="/images/estorella-crest.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Petrol Station</title>
+    <title>ESTORELLA™ — Stay Present. | Luxury Fragrance &amp; Lifestyle House</title>
+    <meta
+      name="description"
+      content="Discover the design vision behind ESTORELLA™. An exploration of luxury perfumes, sculptural bottles and refined presentation, created for moments worth remembering."
+    />
+    <meta name="theme-color" content="#0D0D0E" />
+
+    <!-- Editorial Typography: Cormorant Garamond & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <div id="root"></div>
+    <!-- Netlify Forms detection schema for ESTORELLA™ preference survey -->
+    <form name="estorella-preferences" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="firstName" />
+      <input type="email" name="email" />
+      <input type="tel" name="phone" />
+      <input type="text" name="region" />
+      <input type="text" name="family" />
+      <input type="text" name="intensity" />
+      <input type="text" name="occasion" />
+      <input type="text" name="dislikedNotes" />
+      <textarea name="wishes"></textarea>
+      <input type="checkbox" name="privacyConsent" />
+      <input type="checkbox" name="marketingConsent" />
+    </form>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
